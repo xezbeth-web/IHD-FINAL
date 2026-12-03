@@ -83,6 +83,7 @@ const App = ({ pages }: { pages: Pages }) => {
                 <Route path="/partners" element={<pages.Partners />} />
                 <Route path="/news" element={<pages.News />} />
                 <Route path="/contact" element={<pages.Contact />} />
+                <Route path="/privacy" element={<pages.Privacy />} />
                 {Object.entries(legacyRedirects).map(([from, to]) => (
                   <Route key={from} path={from} element={<Navigate to={to} replace />} />
                 ))}

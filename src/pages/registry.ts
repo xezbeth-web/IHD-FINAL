@@ -13,5 +13,6 @@ export interface Pages {
   Partners: ComponentType;
   News: ComponentType;
   Contact: ComponentType;
+  Privacy: ComponentType;
   NotFound: ComponentType;
 }

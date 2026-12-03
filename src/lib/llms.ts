@@ -53,6 +53,7 @@ export const llmsTxt = () => {
     `- [Project portfolio](${absoluteUrl('/projects')}): all projects, filterable by discipline and sector`,
     `- [Partners](${absoluteUrl('/partners')}): developer relationships and collaborators`,
     `- [Contact](${absoluteUrl('/contact')}): request technical advisory`,
+    `- [Privacy policy](${absoluteUrl('/privacy')}): how personal information sent through the site is handled`,
     ''
   );
   return lines.join('\n');

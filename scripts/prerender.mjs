@@ -47,6 +47,7 @@ const pageFor = (route) => {
   if (first === 'partners') return 'Partners';
   if (first === 'news') return 'News';
   if (first === 'contact') return 'Contact';
+  if (first === 'privacy') return 'Privacy';
   return null;
 };
 const entryKey = Object.keys(manifest).find((k) => manifest[k].isEntry);

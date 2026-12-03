@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { scrollToOffset } from '../lib/scroll';
 import { SITE } from '../lib/site';
 import { SocialIcon } from './SocialIcons';
@@ -32,6 +33,9 @@ const Footer = () => (
         <a href={`tel:${SITE.phoneE164}`} className="transition-colors hover:text-ink">
           {SITE.phoneDisplay}
         </a>
+        <Link to="/privacy" className="transition-colors hover:text-ink">
+          Privacy Policy
+        </Link>
       </p>
       <ul className="flex items-center gap-2 md:ml-auto md:mr-6">
         {SITE.social.map((s) => (

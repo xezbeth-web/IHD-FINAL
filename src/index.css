@@ -96,6 +96,19 @@
     @apply w-full rounded border border-white/10 bg-surface-raised px-3 py-2.5 text-sm text-ink transition-colors placeholder:text-ink-muted/70 focus:border-signal/70 focus:outline-none focus:ring-1 focus:ring-signal/25;
   }
 
+  /* Long-form reading text (privacy policy). */
+  .policy-body {
+    @apply space-y-5 text-[15px] font-light leading-[1.8] text-ink-body;
+  }
+
+  .policy-body strong {
+    @apply font-medium text-ink;
+  }
+
+  .policy-link {
+    @apply text-ink underline decoration-white/25 underline-offset-4 transition-colors hover:text-signal hover:decoration-signal/60;
+  }
+
   .img-treatment {
     @apply grayscale-[35%] transition duration-700 ease-out group-hover:scale-[1.03] group-hover:grayscale-0;
   }

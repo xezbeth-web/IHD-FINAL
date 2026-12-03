@@ -1,5 +1,6 @@
 import { FormEvent, Suspense, lazy, useId, useRef, useState } from 'react';
 import type ReCAPTCHAType from 'react-google-recaptcha';
+import { Link } from 'react-router-dom';
 import { disciplines } from '../data/disciplines';
 import { SITE } from '../lib/site';
 
@@ -208,6 +209,10 @@ const InquiryForm = ({ defaultDiscipline = '' }: { defaultDiscipline?: string })
         <a href={`mailto:${SITE.email}`} className="text-ink-secondary underline decoration-white/20 underline-offset-4 hover:text-ink">
           {SITE.email}
         </a>
+        . See how we handle your details in our{' '}
+        <Link to="/privacy" className="text-ink-secondary underline decoration-white/20 underline-offset-4 hover:text-ink">
+          Privacy Policy
+        </Link>
         .
       </p>
     </form>

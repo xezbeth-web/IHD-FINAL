@@ -14,7 +14,8 @@ const loaders = {
   Sector: () => import('./Sector'),
   Partners: () => import('./Partners'),
   News: () => import('./News'),
-  Contact: () => import('./Contact')
+  Contact: () => import('./Contact'),
+  Privacy: () => import('./Privacy')
 };
 
 export const pages: Pages = {
@@ -28,7 +29,8 @@ export const pages: Pages = {
   Sector: lazy(loaders.Sector),
   Partners: lazy(loaders.Partners),
   News: lazy(loaders.News),
-  Contact: lazy(loaders.Contact)
+  Contact: lazy(loaders.Contact),
+  Privacy: lazy(loaders.Privacy)
 };
 
 /** Starts downloading the chunk for a path (no-op for Home and unknown paths). */
@@ -53,6 +55,8 @@ export const preloadRoute = (path: string) => {
                 ? loaders.News
                 : first === 'contact'
                   ? loaders.Contact
-                  : null;
+                  : first === 'privacy'
+                    ? loaders.Privacy
+                    : null;
   return loader?.();
 };

@@ -67,14 +67,16 @@ interface PageHeroProps {
   image?: { src: string; alt: string };
   /** Shorter masthead for pages whose first job is a task (e.g. the contact form). */
   compact?: boolean;
+  /** Set false on reading pages so the content follows directly instead of sliding over the masthead. */
+  stack?: boolean;
 }
 
 /**
  * Inner-page opening scene: breadcrumb, eyebrow, the page's single H1 (revealed word by word)
  * and a lead, optionally over a full-bleed project photograph that drifts as the page scrolls.
  */
-export const PageHero = ({ eyebrow, title, lead, trail, children, aside, image, compact = false }: PageHeroProps) => (
-  <Scene full={!compact} aria-labelledby="page-title" className="scene-intro overflow-hidden">
+export const PageHero = ({ eyebrow, title, lead, trail, children, aside, image, compact = false, stack = true }: PageHeroProps) => (
+  <Scene full={!compact} stack={stack} aria-labelledby="page-title" className="scene-intro overflow-hidden">
     {image ? (
       <div className="absolute inset-0" data-depth="120">
         <div className="absolute inset-0" data-rv="fade">

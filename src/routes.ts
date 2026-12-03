@@ -13,7 +13,8 @@ export const prerenderRoutes = [
   ...projects.map((p) => `/projects/${p.slug}`),
   '/partners',
   '/news',
-  '/contact'
+  '/contact',
+  '/privacy'
 ];
 
 const largest = (key: string) => {
